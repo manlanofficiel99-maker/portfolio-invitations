@@ -13,16 +13,21 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://manlanofficiel99-maker.github.io/portfolio-invitations/images/apercu.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script src="debut.js?v=2"></script>
 <link rel="icon" href="images/icone.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Onest:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
+<div class="pli" id="pli" aria-hidden="true"><i class="pli-poche"></i><i class="pli-rabat"></i><b class="sceau"><i></i><i></i></b></div>
+<canvas class="envol" id="envol" aria-hidden="true"></canvas>
+<div class="couvre" id="couvre" aria-hidden="true"></div>
 <header class="tete" id="tete">
   <a class="logo" id="logo" href="#accueil"></a>
+  <a class="btn mini" href="#commander">Commander</a>
   <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu"><span aria-hidden="true">☰</span><span class="vh">Ouvrir le menu</span></button>
   <nav id="menu" aria-label="Menu principal">
     <button class="fermer" id="fermer" type="button"><span aria-hidden="true">×</span><span class="vh">Fermer le menu</span></button>
@@ -32,7 +37,7 @@
 </header>
 
 <main id="contenu">
-<section class="accueil" id="accueil" data-sol="#ffa6cf" data-encre="#3b0a1e">
+<div class="entree"><section class="accueil" id="accueil" data-sol="#ffa6cf" data-encre="#3b0a1e">
   <h1><span>Une invitation,</span> <span class="ouvre">ça s'ouvre.</span></h1>
   <div class="accroche">
     <p>Huit pages pour huit évènements. Chacune s'ouvre d'un geste, sur le téléphone de vos invités.</p>
@@ -40,23 +45,27 @@
   </div>
   <div class="scene-roue" id="scene-roue"><div class="roue" id="roue"></div></div>
   <button class="pause" id="pause" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path class="p1" d="M5 3h4v14H5zM11 3h4v14h-4z"/><path class="p2" d="M5 3l12 7-12 7z"/></svg><span class="vh">Arrêter la roue</span></button>
-</section>
+</section></div>
 
 <div id="scenes"><noscript><p class="sans-js">Activez JavaScript pour voir les maquettes.</p></noscript></div>
+
+<section class="arguments" id="arguments" data-sol="#ffa6cf" data-encre="#3b0a1e"><div class="fixe" id="phrases"></div></section>
 
 <section class="prenom" id="prenom" data-sol="#3b0a1e" data-encre="#ffa6cf">
   <h2>Chaque invité reçoit la sienne.</h2>
   <label for="nom">Tapez le prénom d'un invité</label>
   <input id="nom" type="text" maxlength="24" autocomplete="off" spellcheck="false" placeholder="Tante Fati">
   <div class="envoi">
-    <div class="bulle"><p id="bulle-texte"></p><p class="lien" id="bulle-lien"></p></div>
+    <div class="bulle" id="bulle"><p id="bulle-texte"></p><p class="lien" id="bulle-lien"></p></div>
     <div class="actions"><a class="btn plein" id="voir-nom" target="_blank" rel="noopener noreferrer"></a><button class="btn" id="copier" type="button">Copier le lien</button><p id="copie" role="status"></p></div>
   </div>
 </section>
 
 <section class="contient" id="contient" data-sol="#ffffff" data-encre="#3b0a1e">
+  <div class="fixe">
   <h2>Tout ce que vos invités demandent, au même endroit.</h2>
   <ul id="fonctions"></ul>
+  </div>
 </section>
 
 <section class="commander" id="commander" data-sol="#d92308" data-encre="#ffffff">
@@ -86,7 +95,8 @@
   <div><h2>Sur cette page</h2><ul><li><a href="#accueil">Accueil</a></li><li><a href="#prenom">À votre nom</a></li><li><a href="#contient">Dans chaque page</a></li><li><a href="#commander">Commander</a></li></ul></div>
   <p class="petit">Ces huit pages sont des exemples : les noms, les lieux et les numéros sont inventés. Les photos viennent d'Unsplash et les personnes n'ont aucun lien avec ces exemples.</p>
 </footer>
-<script src="config.js?v=1"></script>
-<script src="app.js?v=1"></script>
+<script src="config.js?v=2"></script>
+<script src="effets.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
