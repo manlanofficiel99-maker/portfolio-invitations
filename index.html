@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://manlanofficiel99-maker.github.io; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Pages d'invitation pour vos évènements</title>
+<meta name="description" content="Huit pages d'invitation à ouvrir : mariage, anniversaire, baptêmes, confirmation, inauguration, diplôme et cérémonie officielle.">
+<meta name="theme-color" content="#ffa6cf">
+<meta property="og:title" content="Une invitation, ça s'ouvre.">
+<meta property="og:description" content="Huit pages d'invitation à essayer sur votre téléphone.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://manlanofficiel99-maker.github.io/portfolio-invitations/images/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Onest:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete" id="tete">
+  <a class="logo" id="logo" href="#accueil"></a>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu"><span aria-hidden="true">☰</span><span class="vh">Ouvrir le menu</span></button>
+  <nav id="menu" aria-label="Menu principal">
+    <button class="fermer" id="fermer" type="button"><span aria-hidden="true">×</span><span class="vh">Fermer le menu</span></button>
+    <a href="#mariage" data-groupe="maquettes">Les maquettes</a><a href="#prenom">À votre nom</a><a href="#contient">Dans chaque page</a>
+    <a class="btn" href="#commander">Commander</a>
+  </nav>
+</header>
+
+<main id="contenu">
+<section class="accueil" id="accueil" data-sol="#ffa6cf" data-encre="#3b0a1e">
+  <h1><span>Une invitation,</span> <span class="ouvre">ça s'ouvre.</span></h1>
+  <div class="accroche">
+    <p>Huit pages pour huit évènements. Chacune s'ouvre d'un geste, sur le téléphone de vos invités.</p>
+    <a class="btn plein" href="#mariage">Voir les maquettes</a>
+  </div>
+  <div class="scene-roue" id="scene-roue"><div class="roue" id="roue"></div></div>
+  <button class="pause" id="pause" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path class="p1" d="M5 3h4v14H5zM11 3h4v14h-4z"/><path class="p2" d="M5 3l12 7-12 7z"/></svg><span class="vh">Arrêter la roue</span></button>
+</section>
+
+<div id="scenes"><noscript><p class="sans-js">Activez JavaScript pour voir les maquettes.</p></noscript></div>
+
+<section class="prenom" id="prenom" data-sol="#3b0a1e" data-encre="#ffa6cf">
+  <h2>Chaque invité reçoit la sienne.</h2>
+  <label for="nom">Tapez le prénom d'un invité</label>
+  <input id="nom" type="text" maxlength="24" autocomplete="off" spellcheck="false" placeholder="Tante Fati">
+  <div class="envoi">
+    <div class="bulle"><p id="bulle-texte"></p><p class="lien" id="bulle-lien"></p></div>
+    <div class="actions"><a class="btn plein" id="voir-nom" target="_blank" rel="noopener noreferrer"></a><button class="btn" id="copier" type="button">Copier le lien</button><p id="copie" role="status"></p></div>
+  </div>
+</section>
+
+<section class="contient" id="contient" data-sol="#ffffff" data-encre="#3b0a1e">
+  <h2>Tout ce que vos invités demandent, au même endroit.</h2>
+  <ul id="fonctions"></ul>
+</section>
+
+<section class="commander" id="commander" data-sol="#d92308" data-encre="#ffffff">
+  <div>
+    <h2>Et la vôtre ?</h2>
+    <ol>
+      <li><b>Vous envoyez vos infos.</b> La date, le lieu, le programme et vos photos.</li>
+      <li><b>On prépare la page.</b> Vos couleurs, votre histoire et une ouverture à vous.</li>
+      <li><b>Vous partagez un lien.</b> Sur WhatsApp, un par invité si vous voulez.</li>
+    </ol>
+  </div>
+  <form id="demande" novalidate>
+    <label for="evenement">Votre évènement</label>
+    <select id="evenement"></select>
+    <label for="date">La date (facultatif)</label>
+    <input id="date" type="text" maxlength="40" autocomplete="off" placeholder="Samedi 12 juin">
+    <button class="btn plein" type="submit">Écrire sur WhatsApp</button>
+    <p class="petit">Votre message s'ouvre dans WhatsApp, vous le relisez avant de l'envoyer.</p>
+  </form>
+</section>
+</main>
+
+<footer class="pied">
+  <p class="pied-nom" id="pied-nom"></p>
+  <div><h2>Fêtes et familles</h2><ul id="pied-1"></ul></div>
+  <div><h2>Cérémonies</h2><ul id="pied-2"></ul></div>
+  <div><h2>Sur cette page</h2><ul><li><a href="#accueil">Accueil</a></li><li><a href="#prenom">À votre nom</a></li><li><a href="#contient">Dans chaque page</a></li><li><a href="#commander">Commander</a></li></ul></div>
+  <p class="petit">Ces huit pages sont des exemples : les noms, les lieux et les numéros sont inventés. Les photos viennent d'Unsplash et les personnes n'ont aucun lien avec ces exemples.</p>
+</footer>
+<script src="config.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
